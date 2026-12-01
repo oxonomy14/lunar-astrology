@@ -1,0 +1,136 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+
+  min-height: 760px;
+  overflow: hidden;
+
+  background: var(--color-night);
+  color: var(--color-white);
+}
+
+.background {
+  z-index: -2;
+  object-fit: cover;
+  object-position: center 48%;
+}
+
+.overlay {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+
+  background: linear-gradient(
+    90deg,
+    rgb(10 24 39 / 82%) 0%,
+    rgb(10 24 39 / 55%) 42%,
+    rgb(10 24 39 / 10%) 100%
+  );
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+
+  max-width: var(--container-width);
+  padding: 105px 64px 140px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  margin-bottom: 26px;
+
+  color: var(--color-gold);
+
+  font-size: var(--font-size-eyebrow);
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
+.title {
+  margin-bottom: 28px;
+
+  font-family: var(--font-heading);
+  font-size: var(--font-size-caption);
+  font-weight: 700;
+  line-height: 0.98;
+}
+
+.description {
+  max-width: 520px;
+  margin-bottom: 36px;
+
+  color: rgb(255 255 255 / 88%);
+
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 14px 28px;
+
+  border: 1px solid var(--color-gold);
+  border-radius: var(--radius-sm);
+
+  color: var(--color-white);
+  font-size: 16px;
+  font-weight: 500;
+
+  transition: background var(--transition-base), color var(--transition-base);
+}
+
+.cta:hover {
+  background: var(--color-gold);
+  color: var(--color-night);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 700px;
+  }
+
+  .background {
+    object-position: 62% center;
+  }
+
+  .overlay {
+    background: linear-gradient(
+      90deg,
+      rgb(10 24 39 / 78%),
+      rgb(10 24 39 / 40%)
+    );
+  }
+
+  .content {
+    padding: 110px 24px 100px;
+  }
+
+  .title {
+    font-size: clamp(48px, 11vw, 64px);
+  }
+
+  .description {
+    max-width: 420px;
+    font-size: 16px;
+  }
+
+  .cta {
+    padding: 14px 20px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+  .title {
+    font-size: 44px;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+}

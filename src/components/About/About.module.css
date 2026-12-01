@@ -1,0 +1,176 @@
+.about {
+  background: var(--color-ivory);
+}
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 120px 64px;
+}
+
+.eyebrow {
+  margin-bottom: 22px;
+
+  color: var(--color-gold);
+
+  font-size: var(--font-size-eyebrow);
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.aboutWrapper {
+  display: flex;
+  gap: 64px;
+  align-items: center;
+}
+
+/* IMAGE */
+
+.imageWrapper {
+  position: relative;
+  min-height: 560px;
+  overflow: hidden;
+  flex: 0 1 45%;
+  width: 45%;
+  border-radius: var(--radius-md);
+  background: var(--color-sand);
+}
+
+.image {
+  object-fit: cover;
+  object-position: center;
+}
+
+.imageLabel {
+  position: absolute;
+  z-index: 1;
+  bottom: 24px;
+  left: 24px;
+
+  padding: 10px 16px;
+
+  background: rgb(20 38 61 / 75%);
+  color: var(--color-white);
+
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+/* CONTENT */
+
+.content {
+  max-width: 540px;
+}
+
+.title {
+  margin-bottom: 28px;
+
+  color: var(--color-night);
+
+  font-family: var(--font-heading);
+  font-size: var(--font-size-title);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.description {
+  margin-bottom: 20px;
+
+  color: var(--color-text-secondary);
+
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.quote {
+  margin: 30px 0;
+
+  padding-left: 20px;
+  border-left: 2px solid var(--color-gold);
+
+  color: var(--color-text-primary);
+
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* BUTTON */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 14px 28px;
+
+  border: 1px solid var(--color-night);
+  border-radius: var(--radius-sm);
+
+  color: var(--color-night);
+
+  font-size: 16px;
+  font-weight: 500;
+
+  transition: background var(--transition-base), color var(--transition-base);
+}
+
+.button:hover {
+  background: var(--color-night);
+  color: var(--color-white);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1024px) {
+  .about {
+    padding-inline: 36px;
+  }
+
+  .container {
+    gap: 48px;
+  }
+
+  .imageWrapper {
+    min-height: 480px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: var(--section-spacing-mobile) 20px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .imageWrapper {
+    min-height: 440px;
+  }
+
+  .content {
+    max-width: none;
+  }
+
+  .title {
+    font-size: 42px;
+  }
+
+  .quote {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 380px) {
+  .imageWrapper {
+    min-height: 360px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+}

@@ -1,0 +1,52 @@
+:root {
+  /* ==============================
+     COLORS
+  ============================== */
+
+  --color-night: #14263d;
+  --color-ivory: #f8f3ea;
+  --color-gold: #c5a16b;
+  --color-sand: #e9ded0;
+  --color-mist: #d7dde0;
+  --color-white: #ffffff;
+
+  --color-text-primary: #26394a;
+  --color-text-secondary: #77736e;
+
+  /* ==============================
+     TYPOGRAPHY
+  ============================== */
+
+  --font-heading: var(--font-raleway);
+
+  --font-body: var(--font-roboto);
+
+  --font-size-base: 16px;
+  --font-size-caption: 82px;
+  --font-size-title: 54px;
+  --font-size-subtitle: 20px;
+  --font-size-eyebrow: 14px;
+
+  /* ==============================
+     LAYOUT
+  ============================== */
+
+  --container-width: 1158px;
+
+  /* ==============================
+     SPACING
+  ============================== */
+
+  --section-spacing: 120px;
+  --section-spacing-mobile: 72px;
+
+  /* ==============================
+     EFFECTS
+  ============================== */
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+
+  --transition-base: 250ms ease;
+}
