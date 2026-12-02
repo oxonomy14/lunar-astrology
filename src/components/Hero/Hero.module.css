@@ -105,8 +105,9 @@
     );
   }
 
-  .content {
-    padding: 110px 24px 100px;
+  .container {
+    max-width: 768px;
+    padding: 110px 36px 100px;
   }
 
   .title {
@@ -120,17 +121,20 @@
 
   .cta {
     padding: 14px 20px;
-    font-size: 14px;
+    font-size: 16px;
   }
 }
 
-@media (max-width: 380px) {
-  .title {
-    font-size: 44px;
+@media (max-width: 425px) {
+  .hero {
+    min-height: 560px;
+  }
+  .container {
+    max-width: 425px;
+    padding: 72px 24px;
   }
 
-  .eyebrow {
-    font-size: 11px;
-    letter-spacing: 2px;
+  .title {
+    font-size: 44px;
   }
 }

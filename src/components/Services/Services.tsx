@@ -1,4 +1,10 @@
 import styles from './Services.module.css';
+import {
+  LuHeartPulse,
+  LuCrown,
+  LuBriefcaseBusiness,
+  LuWallet,
+} from 'react-icons/lu';
 
 export default function Services() {
   return (
@@ -8,9 +14,7 @@ export default function Services() {
         <ul className={styles.list}>
           <li className={styles.cardItem}>
             <div className={styles.iconWrapper}>
-              <span className={styles.icon} aria-hidden="true">
-                ☾
-              </span>
+              <LuBriefcaseBusiness />
             </div>
             <h3>Реалізація</h3>
             <p>
@@ -21,9 +25,7 @@ export default function Services() {
           </li>
           <li className={styles.cardItem}>
             <div className={styles.iconWrapper}>
-              <span className={styles.icon} aria-hidden="true">
-                ✧
-              </span>
+              <LuHeartPulse />
             </div>
             <h3>Відносини</h3>
             <p>
@@ -33,9 +35,7 @@ export default function Services() {
           </li>
           <li className={styles.cardItem}>
             <div className={styles.iconWrapper}>
-              <span className={styles.icon} aria-hidden="true">
-                ✳
-              </span>
+              <LuWallet />
             </div>
             <h3>Фінанси</h3>
             <p>
@@ -46,9 +46,7 @@ export default function Services() {
           </li>
           <li className={styles.cardItem}>
             <div className={styles.iconWrapper}>
-              <span className={styles.icon} aria-hidden="true">
-                ✳
-              </span>
+              <LuCrown />
             </div>
             <h3>Життєві зміни</h3>
             <p>

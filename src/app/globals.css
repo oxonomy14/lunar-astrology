@@ -60,6 +60,7 @@ textarea {
 
 button {
   cursor: pointer;
+  border: none;
 }
 
 img {
