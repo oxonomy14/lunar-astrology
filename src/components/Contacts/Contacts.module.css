@@ -6,7 +6,7 @@
 .container {
   max-width: var(--container-width);
   margin: 0 auto;
-  padding: 120px 64px;
+  padding: 120px 64px 64px;
 }
 
 /* LAYOUT */

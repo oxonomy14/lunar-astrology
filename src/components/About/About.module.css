@@ -59,6 +59,50 @@
   letter-spacing: 2px;
 }
 
+.imageWrapper {
+  display: block;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+.playButton {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 76px;
+  height: 76px;
+
+  border: 1px solid rgb(255 255 255 / 75%);
+  border-radius: 50%;
+
+  background: rgb(20 38 61 / 80%);
+  color: var(--color-gold);
+
+  font-size: 30px;
+
+  transform: translate(-50%, -50%);
+  transition: background var(--transition-base),
+    transform var(--transition-base);
+}
+
+.imageWrapper:hover .playButton {
+  background: var(--color-night);
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.imageWrapper:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 4px;
+}
+
 /* CONTENT */
 
 .content {

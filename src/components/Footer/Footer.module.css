@@ -6,7 +6,7 @@
 .container {
   max-width: var(--container-width);
   margin: 0 auto;
-  padding: 72px 64px 28px;
+  padding: 48px 64px 28px;
 }
 
 /* MAIN */
@@ -16,7 +16,7 @@
   justify-content: space-between;
   gap: 48px;
 
-  padding-bottom: 56px;
+  padding-bottom: 40px;
 }
 
 /* BRAND */
