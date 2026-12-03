@@ -1,7 +1,6 @@
-
-import Image from "next/image";
-import Header from "../Header/Header";
-import styles from "./Hero.module.css";
+import Image from 'next/image';
+import Header from '../Header/Header';
+import styles from './Hero.module.css';
 
 export default function Hero() {
   return (
@@ -20,9 +19,7 @@ export default function Hero() {
       <Header />
 
       <div className={styles.container}>
-        <p className={styles.eyebrow}>
-          АСТРОЛОГІЯ · САМОПІЗНАННЯ
-        </p>
+        <p className={styles.eyebrow}>АСТРОЛОГІЯ · САМОПІЗНАННЯ</p>
 
         <h1 className={styles.title}>
           Ваш
@@ -33,8 +30,8 @@ export default function Hero() {
         </h1>
 
         <p className={styles.description}>
-          Астрологічні консультації, натальні карти
-          та прогнози для важливих етапів життя.
+          Астрологічні консультації: натальна карта, персональні прогнози та
+          аналіз життєвих періодів
         </p>
 
         <a href="#contacts" className={styles.cta}>
