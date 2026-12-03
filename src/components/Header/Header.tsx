@@ -28,7 +28,7 @@ export default function Header() {
           ))}
         </nav>
 
-        <Link href="#contacts" className={styles.btnContact}>
+        <Link href="#footer" className={styles.btnContact}>
           Контакти
         </Link>
         <button className={styles.btnMenu} aria-label="Відкрити меню">
