@@ -25,7 +25,7 @@ export default function Footer() {
           <div className={styles.brand}>
             <Link href="/" className={styles.logo}>
               <span className={styles.symbol}>☾</span>
-              <span>LUNAR</span>
+              <span>LUNARI</span>
             </Link>
 
             <p className={styles.tagline}>
@@ -116,7 +116,7 @@ export default function Footer() {
 
         <div className={styles.bottom}>
           <p className={styles.copyright}>
-            © {currentYear} LUNAR. Усі права захищені.
+            © {currentYear} LUNARI. Усі права захищені.
           </p>
 
           <p className={styles.developer}>

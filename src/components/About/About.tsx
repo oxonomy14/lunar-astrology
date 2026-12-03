@@ -18,7 +18,7 @@ export default function About() {
               className={styles.image}
             />
 
-            <span className={styles.imageLabel}>LUNAR · ASTROLOGY</span>
+            <span className={styles.imageLabel}>LUNARI · ASTROLOGY</span>
           </div>
 
           <div className={styles.content}>

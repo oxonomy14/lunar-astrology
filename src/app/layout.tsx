@@ -3,6 +3,7 @@ import { Raleway, Roboto } from 'next/font/google';
 
 import './globals.css';
 import Footer from '@/components/Footer/Footer';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 const roboto = Roboto({
   variable: '--font-roboto',
@@ -20,13 +21,13 @@ const raleway = Raleway({
 
 export const metadata: Metadata = {
   title: {
-    default: 'LUNAR — Астрологічні консультації',
-    template: '%s | LUNAR',
+    default: 'LUNARI — Астрологічні консультації',
+    template: '%s | LUNARI',
   },
   description:
     'Астрологічні консультації, аналіз натальної карти та прогнози для важливих етапів життя.',
   openGraph: {
-    title: 'LUNAR — Астрологія та самопізнання',
+    title: 'LUNARI — Астрологія та самопізнання',
     description: 'Відкрийте нові можливості через астрологію.',
     locale: 'uk_UA',
     type: 'website',
@@ -43,6 +44,7 @@ export default function RootLayout({
       <body>
         {children}
         <Footer />
+        <SpeedInsights />
       </body>
     </html>
   );

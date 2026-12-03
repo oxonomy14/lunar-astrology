@@ -13,11 +13,11 @@ export default function Header() {
   return (
     <header className={styles.header}>
       <div className={styles.container}>
-        <Link href="/" className={styles.logo} aria-label="LUNAR — головна">
+        <Link href="/" className={styles.logo} aria-label="LUNARI — головна">
           <span className={styles.symbol} aria-hidden="true">
             ☾
           </span>
-          <span>LUNAR</span>
+          <span>LUNARI</span>
         </Link>
 
         <nav className={styles.navigation} aria-label="Головна навігація">
