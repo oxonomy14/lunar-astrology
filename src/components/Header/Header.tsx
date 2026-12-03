@@ -3,7 +3,7 @@ import { LuMenu } from 'react-icons/lu';
 import styles from './Header.module.css';
 
 const navigation = [
-  { label: 'Послуги', href: '#services' },
+  { label: 'Консультації', href: '#pricing' },
   { label: 'Про мене', href: '#about' },
   { label: 'Відгуки', href: '#testimonials' },
   { label: 'Блог', href: '#blog' },

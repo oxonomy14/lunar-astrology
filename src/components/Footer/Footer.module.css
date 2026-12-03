@@ -1,0 +1,233 @@
+.footer {
+  background: var(--color-night);
+  color: var(--color-white);
+}
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 72px 64px 28px;
+}
+
+/* MAIN */
+
+.main {
+  display: flex;
+  justify-content: space-between;
+  gap: 48px;
+
+  padding-bottom: 56px;
+}
+
+/* BRAND */
+
+.brand {
+  flex: 1 1 30%;
+  max-width: 280px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 20px;
+
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.symbol {
+  color: var(--color-gold);
+  font-size: 38px;
+  line-height: 1;
+}
+
+.tagline {
+  color: rgb(255 255 255 / 65%);
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* CONTACTS */
+
+.contacts {
+  flex: 1 1 35%;
+}
+
+.heading {
+  margin-bottom: 24px;
+
+  color: var(--color-white);
+
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.contactList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contactList a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  color: rgb(255 255 255 / 75%);
+
+  font-size: 14px;
+
+  transition: color var(--transition-base);
+}
+
+.contactList a:hover {
+  color: var(--color-gold);
+}
+
+.contactList svg {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+
+  color: var(--color-gold);
+}
+
+/* ADDRESS */
+
+.address {
+  flex: 1 1 25%;
+}
+
+.address p {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  color: rgb(255 255 255 / 75%);
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.address svg {
+  flex-shrink: 0;
+  width: 19px;
+  height: 19px;
+  margin-top: 3px;
+
+  color: var(--color-gold);
+}
+
+/* LEGAL LINKS */
+
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+
+  padding: 24px 0;
+  border-top: 1px solid rgb(255 255 255 / 15%);
+}
+
+.legal a {
+  color: rgb(255 255 255 / 60%);
+  font-size: 13px;
+
+  transition: color var(--transition-base);
+}
+
+.legal a:hover {
+  color: var(--color-gold);
+}
+
+/* BOTTOM */
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+
+  padding-top: 24px;
+}
+
+.copyright,
+.developer {
+  color: rgb(255 255 255 / 55%);
+  font-size: 13px;
+}
+
+.developer a {
+  color: var(--color-gold);
+  transition: color var(--transition-base);
+}
+
+.developer a:hover {
+  color: var(--color-white);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1024px) {
+  .main {
+    gap: 32px;
+  }
+
+  .brand {
+    flex-basis: 25%;
+  }
+
+  .contacts {
+    flex-basis: 40%;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 64px 36px 24px;
+  }
+
+  .main {
+    flex-wrap: wrap;
+    gap: 48px 32px;
+  }
+
+  .brand {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+
+  .contacts,
+  .address {
+    flex: 1 1 calc(50% - 16px);
+  }
+}
+
+@media (max-width: 425px) {
+  .container {
+    padding: 56px 24px 24px;
+  }
+
+  .main {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .brand,
+  .contacts,
+  .address {
+    flex: 1 1 auto;
+  }
+
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
