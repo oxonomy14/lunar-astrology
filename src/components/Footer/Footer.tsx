@@ -119,7 +119,7 @@ export default function Footer() {
             © {currentYear} LUNARI. Усі права захищені.
           </p>
 
-          <p className={styles.developer}>
+          <p className={styles.visuallyHidden}>
             Розробка сайту —{' '}
             <a
               href="https://andriiweb.dev"

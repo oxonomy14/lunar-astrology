@@ -1,36 +1,193 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LUNARI — Astrology Landing Page
 
-## Getting Started
+**LUNARI** — frontend-проєкт, присвячений створенню сучасного лендингу для
+персонального бренду астролога.
 
-First, run the development server:
+Мета проєкту — розробити естетичний, адаптивний та зручний сайт для презентації
+астрологічних послуг, знайомства з фахівцем і залучення потенційних клієнтів.
+
+## 1. Концепція проєкту
+
+- **Назва:** LUNARI
+- **Тип:** Landing Page
+- **Тематика:** Астрологія та самопізнання
+- **Мова сайту:** Українська
+- **Аудиторія:** Люди, зацікавлені в астрології, самопізнанні та персональних
+  консультаціях.
+- **Основна мета:** Презентація послуг астролога та отримання заявок на
+  консультації.
+
+### Дизайн-концепція
+
+Візуальний стиль — Editorial / Minimalism.
+
+Основні характеристики:
+
+- Світла тепла колірна гама.
+- Темно-синя типографіка.
+- Золоті акценти.
+- Великі заголовки та виразна композиція.
+- Атмосферні фотографії.
+- Мінімалістичні елементи інтерфейсу.
+
+## 2. Технологічний стек
+
+| Технологія    | Призначення            |
+| ------------- | ---------------------- |
+| Next.js 16    | React-фреймворк        |
+| React 19      | Побудова інтерфейсу    |
+| TypeScript    | Типізація              |
+| CSS Modules   | Стилізація компонентів |
+| React Icons   | Бібліотека іконок      |
+| Next.js Image | Оптимізація зображень  |
+| Next.js Link  | Навігація              |
+
+## 3. Структура головної сторінки
+
+На поточному етапі передбачені такі секції:
+
+| Секція       | Призначення                                   |
+| ------------ | --------------------------------------------- |
+| Header       | Логотип та навігація                          |
+| Hero         | Головний екран із презентацією послуг         |
+| Services     | Напрями астрологічних консультацій            |
+| About        | Знайомство з астрологом                       |
+| Testimonials | Відгуки клієнтів                              |
+| Blog         | Публікації та статті                          |
+| Contacts     | Контактна інформація та запис на консультацію |
+
+## 4. Структура проєкту
+
+Основні компоненти організовані за принципом окремих директорій із компонентом
+та відповідним CSS Module.
+
+```text
+src/
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── globals.css
+│
+├── components/
+│   ├── Header/
+│   │   ├── Header.tsx
+│   │   └── Header.module.css
+│   │
+│   ├── Hero/
+│   │   ├── Hero.tsx
+│   │   └── Hero.module.css
+│   │
+│   ├── Services/
+│   │   ├── Services.tsx
+│   │   └── Services.module.css
+│   │
+│   └── About/
+│       ├── About.tsx
+│       └── About.module.css
+│
+├── styles/
+│   └── variables.css
+│
+└── public/
+    └── images/
+```
+
+_Структура відображає поточну архітектурну концепцію та може доповнюватися в
+процесі розробки._
+
+## 5. Дизайн-система
+
+### Кольорова палітра
+
+| Змінна          | Колір     | Призначення          |
+| --------------- | --------- | -------------------- |
+| `--color-night` | `#14263d` | Основний темно-синій |
+| `--color-ivory` | `#f8f3ea` | Основний фон         |
+| `--color-gold`  | `#c5a16b` | Акцентний золотий    |
+| `--color-sand`  | `#e9ded0` | Додатковий фон       |
+| `--color-mist`  | `#d7dde0` | Нейтральний відтінок |
+| `--color-white` | `#ffffff` | Білий                |
+
+### Типографіка
+
+- **Raleway** — заголовки.
+- **Roboto** — основний текст.
+
+### Основні параметри
+
+- Максимальна ширина контейнера: `1158px`.
+- Базовий розмір тексту: `16px`.
+- Радіуси заокруглення: `4px`, `8px`, `16px`.
+- Базова тривалість анімацій: `250ms`.
+
+## 6. Встановлення та запуск
+
+### Вимоги
+
+- Node.js
+- npm
+
+### Встановлення залежностей
+
+```bash
+npm install
+```
+
+### Запуск локального сервера розробки
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Після запуску сайт буде доступний за адресою:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Створення production-збірки
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+### Запуск production-версії
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 7. Особливості реалізації
 
-## Deploy on Vercel
+- Компонентний підхід до розробки інтерфейсу.
+- Використання CSS Modules для ізоляції стилів.
+- Централізоване зберігання CSS-змінних.
+- Адаптивна верстка для різних розмірів екранів.
+- Використання семантичної HTML-розмітки.
+- Оптимізація зображень засобами Next.js.
+- Підтримка доступності інтерфейсу.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 8. План подальшої розробки
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [ ] Завершити адаптивну верстку Header.
+- [x] Реалізувати Hero.
+- [x] Реалізувати Services.
+- [x] Реалізувати About.
+- [ ] Реалізувати Testimonials.
+- [ ] Реалізувати Blog.
+- [ ] Реалізувати Contacts.
+- [ ] Додати функціональність мобільної навігації.
+- [ ] Реалізувати форму запису на консультацію.
+- [ ] Провести SEO-оптимізацію.
+- [ ] Перевірити продуктивність та доступність.
+- [ ] Підготувати production-деплой.
+
+## 9. Статус проєкту
+
+**Development — In Progress**
+
+Проєкт перебуває на етапі розробки frontend-інтерфейсу.
+
+---
+
+**LUNARI** — Astrology & Self-Discovery.
